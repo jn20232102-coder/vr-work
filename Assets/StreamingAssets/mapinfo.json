@@ -1,0 +1,10 @@
+{
+    "deviceType": 2,
+    "enableHighPrecisionMode": 0,
+    "enableHighPrecisionModeApplication": 0,
+    "mapScale": 1.0,
+    "marker_number": 0,
+    "numKeyframes": 223,
+    "slamArch": 2,
+    "slamVersion": " SLAM 2.0.0.11 bc790730-dirty"
+}
